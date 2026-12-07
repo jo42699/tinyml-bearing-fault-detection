@@ -10,6 +10,7 @@ The project combines embedded software development, machine learning integration
 
 
 
+
 ![Raspberry Pi Pico project setup](images/IMG_7967.jpeg)
 
 ## Technologies & Tools
