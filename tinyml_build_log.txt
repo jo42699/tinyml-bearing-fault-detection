@@ -16332,8 +16332,3 @@ C:/Users/pc/Desktop/tinyml-lab/pico_blink_test/lib/pico-tflmicro/src/third_party
       |           ^~~~~~~~~~~
 C:/Users/pc/Desktop/tinyml-lab/pico_blink_test/lib/pico-tflmicro/src/third_party/flatbuffers/include/flatbuffers/flatbuffer_builder.h:314:11: note: template argument deduction/substitution failed:
 ninja: build stopped: subcommand failed.
-
-
-
-
-
