@@ -114,6 +114,3 @@ This project is an ongoing exploration of TinyML, embedded systems and edge comp
 ## Author
 
 **Joseph Imobio**
-
-
-
